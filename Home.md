@@ -1,4 +1,4 @@
-This application was created as a learning project for OpenGL. First of all I started with OpenGL C++ application for Windows. And after I finished some basic logic I decided to try to port it to mobiles: Android platform is supporting native applications with NDK, so Here is the result.
+This application was created as a learning project for OpenGL. First of all I started with OpenGL C++ application for [Windows](https://github.com/optiklab/AsteroidsRecovery/wiki). And after I finished some basic logic I decided to try to port it to mobiles: Android platform is supporting native applications with NDK, so Here is the result.
 
 It was written on a plain C++ with using OpenGL for mobiles. It have no any audio, but contains simple game logic and graphics.
 
