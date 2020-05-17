@@ -3,6 +3,6 @@ This application was created as a learning project for OpenGL. First of all, I s
 It was written in a plain C++ with using OpenGL for mobiles. It has no any audio, but contains simple game logic and graphics.
 
 I do not have screenshots from mobile at the moment, but this is only a port from my Windows version of this game and looks pretty similar. So, here are screenshots:
-![1](https://optiklab.github.io/blog/img/Asteroids.jpg)
-![2](https://optiklab.github.io/blog/img/Asteroids1.jpg)
-![3](https://optiklab.github.io/blog/img/Asteroids2.jpg)
+![1](https://optiklab.github.io/img/Asteroids.jpg)
+![2](https://optiklab.github.io/img/Asteroids1.jpg)
+![3](https://optiklab.github.io/img/Asteroids2.jpg)
